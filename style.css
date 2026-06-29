@@ -1,0 +1,129 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container{
+    width: 410px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgb(6, 6, 6);
+    background-color: aquamarine;
+    border: none;
+}
+
+.container:hover{
+    box-shadow: 0 0 20px red;
+}
+
+.container:hover{
+    background-color: rgb(84, 254, 11);
+}
+
+u{
+    text-align: center;
+}
+
+u{
+    color: rgb(254, 115, 1);
+}
+
+u{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.box:hover{
+    box-shadow: 0 0 15px rgb(1, 84, 249);
+}
+
+label{
+    display: block;
+    margin-top: 10px;
+    color: rgb(244, 75, 3);
+}
+
+.box{
+    width: 90%;
+    padding: 5px;
+    margin-top: 5px;
+    border-top-right-radius: 5px;
+    border-right: none;
+    border-top-left-radius: 5px;
+    border-bottom-style: 1px solid black;
+    border-left: 1px solid black;
+    padding-left: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    box-shadow: 0 0 20px black;
+}
+
+button{
+    width: 25%;
+    padding: 10px;
+    margin-top: 15px;
+    background: blue;
+    color: rgb(249, 247, 247);
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    box-shadow: 0 0 10px black;
+}
+
+#reset1{
+       width: 25%;
+    padding: 10px;
+    margin-top: 15px;
+    background: blue;
+    color: rgb(244, 241, 241);
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+     box-shadow: 0 0 10px black;
+     margin-left: 20px;
+}
+
+button:hover{
+    background: rgb(19, 19, 105);
+}
+
+button:hover{
+    box-shadow: 0 0 20px red;
+}
+
+#reset1:hover{
+    background:rgb(19, 19, 105)
+}
+
+#reset1:hover{
+    box-shadow: 0 0 20px red;
+}
+
+#resume:hover{
+    background: rgb(152, 72, 6);
+
+}
+#resume{
+       width: 40%;
+    padding: 10px;
+    margin-top: 15px;
+    background: rgb(255, 89, 0);
+    color: rgb(237, 234, 234);
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    box-shadow: 0 0 10px black;
+}
+
+#resume:hover{
+    box-shadow: 0 0 20px rgb(0, 0, 255);
+}
+
+#message{
+    text-align: center;
+    color: green;
+    margin-top: 20px;
+}
